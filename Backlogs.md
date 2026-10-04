@@ -6,6 +6,7 @@
 * on device voice gent: pipecat
 * full duplex avatar in, avatar out:  Tavus Griffin
 * synthesia sessions
+* Eval: t-entity
 
 
 
