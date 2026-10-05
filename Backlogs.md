@@ -6,7 +6,7 @@
 * migration tools from copilot/11labs to voice agent
 * Honey Hive with voice agent for eval
 * video agent https://libtv.com/
-
+* integration with sre agent, copilot agent
 
 
 ## Model
