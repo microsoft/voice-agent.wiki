@@ -37,11 +37,10 @@ Source: [Microsoft Foundry Voice Agent best practices](https://learn.microsoft.c
 Foundry voice traces represent complete voice conversations, with turn events, transcripts, voice-pipeline operations, model/tool calls, STT/TTS, VAD, latency, and optional audio references.
 [Conversation API sample](https://github.com/microsoft/voice-agent/blob/main/samples/README.md)
 
-# Telemetry / OpenTelemetry: 
+# Telemetry / OpenTelemetry / Application Insights:
 Foundry uses OpenTelemetry conventions for agent tracing.
 
-# Application Insights: 
-Yes. Voice traces flow into the Application Insights resource connected to the Foundry project. No voice-specific exporter is required. 
+Foundry Voice Agent traces → Application Insights: Voice conversation traces automatically flow to the Application Insights resource connected to the Foundry project. They can contain turn-level spans for model calls, tools, STT, TTS, VAD, TTFA, and interruptio
 
 # HoneyHive Integration: 
 It should be possible to export trace from agents and import into HoneyHive.
