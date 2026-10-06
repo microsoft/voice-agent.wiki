@@ -6,8 +6,32 @@ Microsoft's Voice Agent resource repo contains explicit handoff and subagent exa
 [finance sample](https://github.com/microsoft/voice-agent/blob/main/docs/README.md)
 
 # Voice best practices: 
-Microsoft documents guidance covering latency, turn-taking, recognition, speech-to-speech versus cascaded STT → LLM → TTS architecture, tools, and 
-production monitoring.
+## Voice Agent Architecture: Speech-to-Speech vs. Cascaded
+
+**Recommendation:** Prefer **Speech-to-Speech** for conversational experiences. Use **Cascaded STT → LLM → TTS** when additional model, voice, locale, or transcription control is required.
+
+| Architecture | Use When |
+|---|---|
+| **Speech-to-Speech** | Low latency and natural, real-time conversation are the priority |
+| **Cascaded STT → LLM → TTS** | You need model/voice flexibility, custom voices, specific locales, or transcription control |
+
+### Speech-to-Speech
+- Native real-time model combines audio understanding and generation.
+- Preferred for highly conversational experiences.
+- Optimizes for low time-to-first-audio and natural interaction.
+
+### Cascaded STT → LLM → TTS
+- Separates speech recognition, reasoning, and speech synthesis.
+- Provides greater flexibility across models and voices.
+- Recommended when custom voice, locale coverage, or transcription control outweighs the additional pipeline stages.
+
+### Simple Decision Rule
+
+> **Speech-to-Speech = optimize for conversational experience and latency.**  
+> **Cascade = optimize for control, customization, and model/voice flexibility.**
+
+Source: [Microsoft Foundry Voice Agent best practices](https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/voice-agent-best-practice)
+
 
 # Conversation tracing: 
 Foundry voice traces represent complete voice conversations, with turn events, transcripts, voice-pipeline operations, model/tool calls, STT/TTS, VAD, latency, and optional audio references.
