@@ -46,4 +46,9 @@ Foundry Voice Agent traces → Application Insights: Voice conversation traces a
 It should be possible to export trace from agents and import into HoneyHive.
  
 # Port a voice agent from Copilot Studio to Voice Agent In Foundry Service
+1. **Port prompts, model selection, and tools.** Adapt instructions, select a supported model, and reconnect tools.
+2. **Reconnect knowledge and data sources.** Restore access to documents and business systems.
+3. **Map topic flows to specialist agents and handoffs.** Define each agent’s responsibility, handoff conditions, and context to pass.
+4. **Configure voice and channels.** Set the voice, languages, interruption behavior, and application or phone integration.
+5. **Validate and migrate traffic.** Test conversation flows and actions, then gradually switch customers to the Foundry agent.
 
