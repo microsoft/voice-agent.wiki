@@ -4,8 +4,6 @@ Frequently asked questions about Voice Agent, getting started, and troubleshooti
 
 [[Reference architecture / samples / best practices]]
 
-[[How to port a voice agent from Copilot Studio to Voice Agent In Foundry Service]]
-
 ## What is Voice Agent?
 
 Voice Agent in Foundry Agent Service combines real-time voice interaction with agent capabilities such as instructions, tools, knowledge, and orchestration.
